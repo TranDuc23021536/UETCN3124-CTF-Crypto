@@ -1,0 +1,10 @@
+﻿# Kho challenge và lời giải của ban tổ chức (không đưa lên)
+challenges/lactf-archive/
+challenges/_spoilers/
+lactf-archive/
+
+# Môi trường và file tạm
+venv/
+__pycache__/
+*.pyc
+flag.txt
